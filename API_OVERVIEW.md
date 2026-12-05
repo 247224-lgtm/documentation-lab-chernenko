@@ -106,7 +106,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9
 ```
 ---
 
-##⚠️ Коди стану та помилок HTTP
+## ⚠️ Коди стану та помилок HTTP
 
 | Код | Статус | Опис та причина виникнення |
 | :---: | :--- | :---|
